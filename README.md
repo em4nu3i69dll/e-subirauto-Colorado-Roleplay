@@ -66,3 +66,7 @@ Selección de colores y modo RGB.
 Diseño y desarrollo por **EM4NU3L69dll**.
 
 [Perfil](https://github.com/em4nu3i69dll) · [Portafolio](https://em4nu3l69dll.dev/)
+
+## Autoría y derechos
+
+Desarrollo propio de **Emanuel Nazareno Duarte (EM4NU3L69dll)**. Todos los derechos reservados. [Alcance y condiciones](AUTORIA.md).
